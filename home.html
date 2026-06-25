@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Management System</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        .navbar{
+            background:#0077b6;
+            color:white;
+            padding:15px 50px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .navbar h2{
+            font-size:28px;
+        }
+
+        .navbar ul{
+            list-style:none;
+            display:flex;
+        }
+
+        .navbar ul li{
+            margin-left:20px;
+        }
+
+        .navbar ul li a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+        }
+
+        .hero{
+            height:80vh;
+            background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+            url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero-content h1{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            background:#00b4d8;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:5px;
+            font-size:18px;
+        }
+
+        .services{
+            padding:50px;
+            text-align:center;
+        }
+
+        .services h2{
+            margin-bottom:30px;
+            color:#333;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:250px;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .card h3{
+            color:#0077b6;
+            margin-bottom:10px;
+        }
+
+        footer{
+            background:#0077b6;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>HospitalMS</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Doctor</a></li>
+            <li><a href="#">Patient</a></li>
+            <li><a href="#">Appointment</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Hospital Management System</h1>
+            <p>Providing Better Healthcare for a Better Life</p>
+            <a href="#" class="btn">Get Started</a>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Doctors</h3>
+                <p>Manage doctor information and schedules.</p>
+            </div>
+
+            <div class="card">
+                <h3>Patients</h3>
+                <p>Maintain patient records and history.</p>
+            </div>
+
+            <div class="card">
+                <h3>Appointments</h3>
+                <p>Book and manage appointments easily.</p>
+            </div>
+
+            <div class="card">
+                <h3>Reports</h3>
+                <p>Generate hospital reports instantly.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Hospital Management System | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
